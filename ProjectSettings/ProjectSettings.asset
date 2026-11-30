@@ -929,11 +929,11 @@ PlayerSettings:
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
-  cloudProjectId: db1eb6b3-576e-4c74-a356-8dca25144cf1
+  cloudProjectId: 2fff0371-3d53-4062-93eb-570e190229d3
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
   projectName: Mobile_LeaderBoard
-  organizationId: unity_59a663a593a51492106b
+  organizationId: unity_a417867f7d877fe99922
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
